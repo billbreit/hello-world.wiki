@@ -25,9 +25,15 @@ def HelloWorld():
     print '''Hello World'''
 }}}
 
+
+{{{ python me baby }}}
+
+[[http://www.semantastic.com|Semantastic]]
+
 {{{
 #!python
 class Test:
+    pass
 
     def __init__(self):
         print "Hello World"
