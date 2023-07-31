@@ -43,13 +43,13 @@ if __name__ == '__main__':
 
 Markdown [Semantastic](http://www.semantastic.com)
 
-* [http://www.semantastic.com|Semantastic]
+* [http://www.semantastic.com | Semantastic]
 
 * [http://www.edgewall.com Edgewall Software]
 * [wiki:TitleIndex Title Index] 
 
-* [[http://www.edgewall.com|Edgewall Software]]
-* [[wiki:TitleIndex|Title Index]]
-   or even [[TitleIndex|Title Index]]
+* [[http://www.edgewall.com | Edgewall Software]]
+* [[wiki:TitleIndex | Title Index]]
+   or even [[TitleIndex | Title Index]]
 
 
