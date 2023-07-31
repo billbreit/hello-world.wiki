@@ -28,7 +28,7 @@ def HelloWorld():
 
 {{{ python me baby }}}
 
-[[http://www.semantastic.com|Semantastic]]
+[http://www.semantastic.com|Semantastic]
 
 {{{
 #!python
