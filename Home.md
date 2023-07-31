@@ -28,7 +28,6 @@ def HelloWorld():
 
 {{{ python me baby }}}
 
-[http://www.semantastic.com|Semantastic]
 
 {{{
 #!python
@@ -40,6 +39,11 @@ class Test:
 if __name__ == '__main__':
    Test()
 }}}
+
+
+Markdown [Semantastic](http://www.semantastic.com)
+
+* [http://www.semantastic.com|Semantastic]
 
 * [http://www.edgewall.com Edgewall Software]
 * [wiki:TitleIndex Title Index] 
