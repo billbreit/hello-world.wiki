@@ -1,6 +1,6 @@
-Welcome to the hello-world wiki!
+************Welcome to the hello-world wiki!
 
-Is this a real wiki or whot ?
+Is this a real** wiki** or ** whot** ?
 
 == Title I Bet ==
 
@@ -13,24 +13,25 @@ Is this a real wiki or whot ?
 * bullets list
 
 
-||= Table Header =|| Cell ||
-||||  (details below)  ||
+|| Table Header || Cell ||
+||  Testing ||  (details below)  ||
 
 ||        ||= stable =||= latest =||
 ||= 0.10 =||  0.10.5  || 0.10.6dev||
 ||= 0.11 =||  0.11.6  || 0.11.7dev||
+
+
+
+
+
+== python me baby ==
 
 {{{
 def HelloWorld():
     print '''Hello World'''
 }}}
 
-
-{{{ python me baby }}}
-
-
 {{{
-#!python
 class Test:
     pass
 
@@ -40,10 +41,32 @@ if __name__ == '__main__':
    Test()
 }}}
 
+Code button in editor:
+
+{{{class Test:}}}
+{{{    pass}}}
+
+{{{    def __init__(self):}}}
+{{{        print "Hello World"}}}
+{{{if __name__ == '__main__':}}}
+{{{   Test()}}}
+
+
 
 Markdown [Semantastic](http://www.semantastic.com)
 
-* [http://www.semantastic.com | Semantastic]
+{{{[[http://www.semantastic.com| Semantastic]]}}}
+[[http://www.semantastic.com| Semantastic]]
+
+{{{[http://www.semantastic.com|Semantastic]}}}
+[http://www.semantastic.com|Semantastic]
+
+Negid
+http://www.semantastic.com
+Native
+[http://www.semantastic]
+Bundled
+[[http://www.semantastic.com]]
 
 * [http://www.edgewall.com Edgewall Software]
 * [wiki:TitleIndex Title Index] 
@@ -51,5 +74,72 @@ Markdown [Semantastic](http://www.semantastic.com)
 * [[http://www.edgewall.com | Edgewall Software]]
 * [[wiki:TitleIndex | Title Index]]
    or even [[TitleIndex | Title Index]]
+
+= MarkDown 
+
+Basic Syntax
+These are the elements outlined in John Gruber’s original design document. All Markdown applications support these elements.
+
+Element	Markdown Syntax
+
+ With leading space
+OR
+{{{ With triple brackets }}}
+
+Headings
+ 
+{{{ # H1 }}}
+# H1
+   
+{{{ ## H2 }}}
+## H2
+{{{ ### H3 }}}
+### H3
+
+Bold	**bold text**
+Italic	*italicized text*
+Blockquote	> blockquote
+Ordered List	1. First item
+2. Second item
+3. Third item
+Unordered List	- First item
+- Second item
+- Third item
+Code	`code`
+Horizontal Rule	---
+Link	[title](https://www.example.com)
+Image	![alt text](image.jpg)
+Extended Syntax
+These elements extend the basic syntax by adding additional features. Not all Markdown applications support these elements.
+
+Element	Markdown Syntax
+Table	| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
+Fenced Code Block	```
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "age": 25
+}
+```
+Footnote	Here's a sentence with a footnote. [^1]
+
+[^1]: This is the footnote.
+Heading ID	### My Great Heading {#custom-id}
+Definition List	term
+: definition
+Strikethrough
+~~The world is flat.~~
+
+Task List	- [x] Write the press release
+- [ ] Update the website
+- [ ] Contact the media
+Emoji
+(see also Copying and Pasting Emoji)	That is so funny! :joy:
+Highlight	I need to highlight these ==very important words==.
+Subscript	H~2~O
+Superscript	X^2^
 
 
