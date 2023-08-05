@@ -182,6 +182,25 @@ Nope.
 
 Nope.
 
+How about ...
+
+{{{
+{{{
+<blockquote>
+Hey hey, it's The Fonz !
+</blockquote>}}}
+}}}
+
+{{{
+<blockquote>
+Hey hey, it's The Fonz !
+</blockquote>
+}}}
+
+Nope.
+
+
+
 === Horizontal Rule ===
 
 {{{
