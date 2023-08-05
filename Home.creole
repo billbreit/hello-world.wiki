@@ -1,27 +1,75 @@
-# header1 #
-## header2 ##
-### header3 ###
 
-[[My Site| http:www.semantastic.com]]
+= Heading 1st Level =
+== Heading 2nd Level ==
+=== Heading 3rd Level ===
+==== Heading 4th Level ====
+===== Heading 5th Level =====
+
+=== Links ===
+
+{{{
+[[My Site| http://www.semantastic.com]]
+}}}
+
+[[My Site| http://www.semantastic.com]]
 
 
-[[My Internal Link|internal-ref]]
-[[My Internal Link|internal-ref]]
+{{{
+[[My Internal Link| internal-ref]]
+}}}
 
-{{{[GitHub]}}}
+[[My Internal Link| internal-ref]]
 
-[GitHub] 
+{{[[GitHub]]}}}
 
-{{{<https://github.com/>}}}
+[[GitHub]]
+
+
+
+{{{Negid https://github.com/}}}
 https://github.com/
 
-Link to [[wikipage]]
-[[link_address|link text]]
+{{{~http://www.github.com/}}}
 
-Insert Image
+~http://www.github.com/
+
+Link to [[wikipage]]
+[[link_address| link text]]
+
+Internal Pages
+
+* [[FrontPage]]
+* [[HelpOnEditing/SubPages]]
+* [[/SubPage]]
+* [[../SiblingPage]]
+* [[FrontPage|named link]]
+* [[#anchorname]]
+* [[#anchorname|description]]
+* [[PageName#anchorname]]
+* [[PageName#anchorname|description]]
+* [[attachment:filename.txt]]
+
+External Pages
+
+* http://moinmo.in/
+* [[http://moinmo.in/]]
+* [[http://moinmo.in/|MoinMoin Wiki]]
+* [[http://static.moinmo.in/logos/moinmoin.png]]
+* {{http://static.moinmo.in/logos/moinmoin.png}}
+* [[http://static.moinmo.in/logos/moinmoin.png|moinmoin.png]]
+* [[MeatBall:InterWiki|InterWiki page on MeatBall]]
+* [[file://///servername/share/full/path/to/file/filename%20with%20spaces.txt|link to file filename with spaces.txt]]
+* [[mailto:user@example.com]]
+
+
+
+=== Insert Image ===
 
 {{{{{Image.jpg|title}}}}}
+
 {{Image.jpg|title}}
+
+=== Text ===
 
 {{{**Bold**}}}
 **Bold**
@@ -34,11 +82,26 @@ Insert Image
 
 ... and combinations of above .
 
+{{{This is ,,subscripted,, text.}}}
+This is ,,subscripted,, text.
 
-{{{{{{!python}}}
+{{{This is ^^superscripted^^ text.}}}
+This is ^^superscripted^^ text.
+
+=== Escape ===
+
+{{{This is ##monospace## text}}}
+This is ##monospace## text
+
+{{{Force\\linebreak}}}
+
+Force\\linebreak
+
+
+{{{{{{}}}}}}
 blah blah}}} 
 
-{{{!python
+{{{
  class HTTPRequest:
       def __init__(self):
          pass
@@ -54,13 +117,24 @@ blah blah}}}
             self.form = formlass HTTPRequest:
 }}}
 
-Tables
+
+Formatting Python
+
+{{{
+#!python
+def hello():
+    print "Hello World!"
+}}}
+
+Nope.
+
+=== Tables ===
 
 |=  |= table |= header |
 | a | table  | row     |
 | b | table  | row     |
 
-
+=== Lists ===
 
 * Bullet list
 * Second item
@@ -70,8 +144,9 @@ Tables
 # Second item
 ## Sub item
 
-Force\\linebreak
 
+
+=== Blockquote ===
 
 {{{Right arrow > A Blockquote of Note}}}
 
@@ -81,7 +156,10 @@ Force\\linebreak
 
   A Blockquote of Note
 
-Horizontal Rule
+Nope.
+
+=== Horizontal Rule ===
+
 {{{
 ***
 -----
@@ -94,3 +172,44 @@ Horizontal Rule
 
 *****
 -----
+
+=== Macros ? ===
+
+{{{<<TableOfContents()>>}}}
+<<TableOfContents()>>
+
+<<Anchor(anchorname)>>
+ inserts a link anchor anchorname
+
+<<BR>>
+ inserts a hard line break
+
+<<FootNote(Note)>>
+ inserts a footnote saying Note
+
+<<Include(HelpOnMacros/Include)>>
+ inserts the contents of the page HelpOnMacros/Include inline
+
+
+{{{<<MailTo(user AT example DOT com)>>}}}
+ obfuscates the email address user@example.com to users not logged in
+
+<
+
+{{{<<<x>>>}}} 
+<<<x>>> 
+
+
+=== Variables ? ===
+
+@SIG@
+ inserts your login name and timestamp of modification
+
+@@SIG@@
+
+@TIME@
+ inserts date and time of modification
+
+@@TIME@@
+
+Nope.
