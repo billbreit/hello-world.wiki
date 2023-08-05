@@ -1,8 +1,10 @@
 
-=== Starting Forth ===
+==== Starting Forth ====
 
-=== Purpose ===
+===== Purpose =====
 
 Common tools for Python, MicroPython and sometimes Circuit Python, and any other python(s) worthy of note.
 
 For some background on the sprawlingness of this project, see [[my site| http://www.semantastic.com]].
+
+Creole markup seems to have the most bases covered. See [[CreoleMarkupTest]].
