@@ -1,5 +1,6 @@
 
-= Heading 1st Level =
+= Headers !!! =
+
 == Heading 2nd Level ==
 === Heading 3rd Level ===
 ==== Heading 4th Level ====
@@ -36,7 +37,7 @@ https://github.com/
 Link to [[wikipage]]
 [[link_address| link text]]
 
-Internal Pages
+==== Internal Pages ====
 
 * [[FrontPage]]
 * [[HelpOnEditing/SubPages]]
@@ -44,21 +45,19 @@ Internal Pages
 * [[../SiblingPage]]
 * [[FrontPage|named link]]
 * [[#anchorname]]
-* [[#anchorname|description]]
+* [[#anchorname| description]]
 * [[PageName#anchorname]]
-* [[PageName#anchorname|description]]
+* [[PageName#anchorname| description]]
 * [[attachment:filename.txt]]
 
-External Pages
+==== External Pages ====
 
 * http://moinmo.in/
 * [[http://moinmo.in/]]
-* [[http://moinmo.in/|MoinMoin Wiki]]
+* [[http://moinmo.in/| MoinMoin Wiki]]
 * [[http://static.moinmo.in/logos/moinmoin.png]]
-* {{http://static.moinmo.in/logos/moinmoin.png}}
-* [[http://static.moinmo.in/logos/moinmoin.png|moinmoin.png]]
-* [[MeatBall:InterWiki|InterWiki page on MeatBall]]
-* [[file://///servername/share/full/path/to/file/filename%20with%20spaces.txt|link to file filename with spaces.txt]]
+* [[MeatBall:InterWiki| InterWiki page on MeatBall]]
+* [[file://///servername/share/full/path/to/file/filename%20with%20spaces.txt| link to file filename with spaces.txt]]
 * [[mailto:user@example.com]]
 
 
@@ -68,6 +67,10 @@ External Pages
 {{{{{Image.jpg|title}}}}}
 
 {{Image.jpg|title}}
+
+{{{{{http://static.moinmo.in/logos/moinmoin.png}}}}}
+
+{{http://static.moinmo.in/logos/moinmoin.png}}
 
 === Text ===
 
@@ -130,9 +133,25 @@ Nope.
 
 === Tables ===
 
-|=  |= table |= header |
-| a | table  | row     |
-| b | table  | row     |
+{{{
+|= My Table |= table |= header |     
+| row 1     | cell11 | cell12  |
+| row 2     | cell21 | cell22  |
+}}}
+
+|= My Table |= table |= header |     
+| row 1     | cell11 | cell12  |
+| row 2     | cell21 | cell22  |
+
+{{{
+|= My Table |= table |= header |     
+|= row 1    | cell11 | cell12  |
+|= row 2    | cell21 | cell22  |
+}}}
+
+|= My Table |= table |= header |     
+|= row 1    | cell11 | cell12  |
+|= row 2    | cell21 | cell22  |
 
 === Lists ===
 
@@ -152,26 +171,29 @@ Nope.
 
 > A Blockquote of Note
 
-{{{ leading space A Blockquote of Note}}}
+>> A Blockquote of Note
 
-  A Blockquote of Note
+>>> A Blockquote of Note
+
+{{{ 'leading spaces' A Blockquote of Note}}}
+
+   A Blockquote of Note
+
+''' A Blockquote of Note '''
 
 Nope.
 
 === Horizontal Rule ===
 
 {{{
-***
------
-*****
------
+----
+
+------
 }}}
 
-***
------
+----
 
-*****
------
+------
 
 === Macros ? ===
 
