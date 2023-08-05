@@ -5,4 +5,4 @@
 
 Common tools for Python, MicroPython and sometimes Circuit Python, and any other python(s) worthy of note.
 
-For some background on the sprawlingness of this project, see [[my site| https://www.semantastic.com]].
+For some background on the sprawlingness of this project, see [[my site| http://www.semantastic.com]].
