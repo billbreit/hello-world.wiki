@@ -1,6 +1,14 @@
+## MarkDwon Test
+
+
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 # header1
 ## header2
 ### header3
+
+
+### Links
 
     [My Site](http:www.semantastic.com)
 [My Site](http:www.semantastic.com)
@@ -16,14 +24,33 @@
 
 Insert Image
 
+### Tables
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+### Text
+
     **Bold**
 **Bold**
 
     _Italics_
 _Italics_
 
-    `Code`
-`Code`
+### Code
+
+    ```python
+     s = "Python syntax highlighting"
+     print s
+    ```
+
+```python
+s = "Python syntax highlighting"
+print s
+```
 
 Indent 4 spaces
 
@@ -42,6 +69,7 @@ Indent 4 spaces
             form = parse_qs(self.qs)
             self.form = formlass HTTPRequest:
 
+### Lists
 
     * Item 1
 
@@ -55,6 +83,7 @@ Indent 4 spaces
 1. Item 2
 1. Item 3
 
+### Blockquote
 
      Right arrow > Blockquote
 > Blockquote
