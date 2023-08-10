@@ -25,9 +25,9 @@ For instance, int 0b1100 (12) would return the list [ 0, 0, 1, 1 ], reversed fro
 
 ===== Basic Logic Functions ===== 
 
-* Generalized logical functions, such as "all_off(x, y )", all of x in y. 
+* Generalized logical functions, such as "all_of(x, y )", all of x in y. 
 
-* Special logical functions such as match and diff.  Ex., "match(11, 7)" would return 3, that is "0b1011 & 0b0111" is "0b0011".
+* Special logical functions such as match and diff.  Ex., "match(11, 7)" would return 3, that is "0b1011 & 0b0111" = "0b0011".
 
 ===== The Future =====
 
