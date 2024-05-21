@@ -1,7 +1,7 @@
-## MarkDwon Test
+## MarkDown Test
 
 
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+<https://www.markdownguide.org/cheat-sheet/>
 
 # header1
 ## header2
@@ -10,14 +10,16 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ### Links
 
+( escaped with four spaces )
+
     [My Site](http:www.semantastic.com)
 [My Site](http:www.semantastic.com)
 
     [[My Internal Link|internal-ref]]
 [[My Internal Link|internal-ref]]
 
-    [GitHub]
-[GitHub] 
+    [[GitHub]]
+[[GitHub]] 
 
     <https://github.com/>
 <https://github.com/>
@@ -25,6 +27,14 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 Insert Image
 
 ### Tables
+
+
+    | Tables        | Are           | Cool  |
+    | ------------- |:-------------:| -----:|
+    | col 3 is      | right-aligned | $1600 |
+    | col 2 is      | centered      |   $12 |
+    | zebra stripes | are neat      |    $1 |
+
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
@@ -68,6 +78,7 @@ Indent 4 spaces
         def parse_qs(self):
             form = parse_qs(self.qs)
             self.form = formlass HTTPRequest:
+
 
 ### Lists
 
