@@ -82,11 +82,19 @@ Indent 4 spaces
 
 ### Lists
 
-    * Item 1
+    * Item 1 indented with 4 ( escaped  )
 
 * Item 1
 * Item 2
+  * Item 2 1/2, indented 2 with leading *
 * Item 3
+
+    - Item1, indented with 4 ( escaped ? ) with leading -, same as *
+
+- Item 1
+- Item 2
+  - Item 2B, indent 2 leading -, same as *
+- Item 3
 
     1. Item 1
 
