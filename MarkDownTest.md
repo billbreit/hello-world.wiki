@@ -1,16 +1,23 @@
+Note: Markdown text escaped with four spaces
+
+
+
+    ## MarkDown Test
 ## MarkDown Test
 
-
+    <https://www.markdownguide.org/cheat-sheet/>
 <https://www.markdownguide.org/cheat-sheet/>
 
+    # header1
 # header1
+
+    ## header2
 ## header2
+
+    ### header3
 ### header3
 
-
 ### Links
-
-( escaped with four spaces )
 
     [My Site](http:www.semantastic.com)
 [My Site](http:www.semantastic.com)
